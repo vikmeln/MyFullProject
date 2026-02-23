@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Админ панель</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/api.js"></script>
+    <script src="js/admin.js" defer></script>
+  </head>
+  <body>
+    <div class="admin-container">
+      <div class="admin-header">
+        <h1>Админ панель</h1>
+
+        <div class="admin-nav">
+          <button class="nav-btn active" data-tab="products">Товары</button>
+          <button class="nav-btn" data-tab="add">Добавить</button>
+          <button class="nav-btn" data-tab="users">Пользователи</button>
+          <button class="nav-btn" data-tab="orders">Заказы</button>
+        </div>
+
+        <button id="logoutBtn" class="logout-btn">Выйти</button>
+      </div>
+
+      <section id="productsTab" class="admin-tab active">
+        <h2>Все товары</h2>
+        <div id="productsContainer"></div>
+      </section>
+
+      <section id="addTab" class="admin-tab">
+        <h2 id="formTitle">Добавить товар</h2>
+
+        <form id="productForm" class="admin-form">
+          <input type="text" id="name" placeholder="Название" required />
+          <input type="number" id="price" placeholder="Цена" required />
+          <input type="number" id="stock" placeholder="Количество" required />
+          <textarea id="description" placeholder="Описание"></textarea>
+          <input
+            type="text"
+            id="imageUrl"
+            placeholder="Ссылка на изображение"
+          />
+          <button type="submit" id="submitBtn">Сохранить</button>
+        </form>
+      </section>
+
+      <section id="usersTab" class="admin-tab">
+        <h2>Пользователи</h2>
+        <div id="usersContainer"></div>
+      </section>
+
+      <section id="ordersTab" class="admin-tab">
+        <h2>Заказы</h2>
+        <div id="ordersContainer"></div>
+      </section>
+    </div>
+  </body>
+</html>

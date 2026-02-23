@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Каталог товаров</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/api.js"></script>
+    <script src="js/catalog.js"></script>
+  </head>
+  <body>
+    <div class="page-container">
+      <div class="top-bar">
+        <h1>Каталог техники</h1>
+
+        <div class="top-bar-actions">
+          <button id="cartBtn" class="cart-btn">Корзина</button>
+          <button id="ordersBtn" class="back-btn">Мои заказы</button>
+          <button id="logoutBtn" class="logout-btn">Выйти</button>
+        </div>
+      </div>
+
+      <div class="filters">
+        <input type="text" id="searchInput" placeholder="Поиск..." />
+        <input type="number" id="minPrice" placeholder="Мин. цена" />
+        <input type="number" id="maxPrice" placeholder="Макс. цена" />
+        <button id="searchBtn">Найти</button>
+      </div>
+
+      <div id="productsContainer" class="products-grid"></div>
+
+      <div class="pagination">
+        <button id="prevPage">← Назад</button>
+        <span id="pageInfo"></span>
+        <button id="nextPage">Вперёд →</button>
+      </div>
+    </div>
+  </body>
+</html>

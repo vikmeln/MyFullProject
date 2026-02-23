@@ -1,0 +1,6 @@
+@OnlineTechStore_HostAddress = http://localhost:5139
+
+GET {{OnlineTechStore_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
